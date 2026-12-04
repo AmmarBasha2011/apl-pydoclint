@@ -1,0 +1,20 @@
+{
+  "name": "pydoclint",
+  "package": "pydoclint",
+  "version": "1.0.0",
+  "title": "مكتبة pydoclint — مكتبة docs للغة APL للغة APL",
+  "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
+  "entry": "pydoclint_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydoclint"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydoclint"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydoclint"
+}
